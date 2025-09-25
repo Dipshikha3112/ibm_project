@@ -1,0 +1,43 @@
+[
+    {
+        "id": 1,
+        "title": "Math Homework",
+        "subject": "Math",
+        "description": "Chapter 5 exercises",
+        "dueDate": "2025-09-30",
+        "startTime": "09:00",
+        "endTime": "11:00",
+        "priority": "high",
+        "progress": 0,
+        "status": "pending",
+        "createdAt": "2025-09-25T00:00:00Z",
+        "recurring": false,
+        "category": "Math"
+    },
+    {
+        "id": 2,
+        "title": "Read History Book",
+        "subject": "History",
+        "description": "Pages 100-150",
+        "dueDate": "2025-10-05",
+        "priority": "medium",
+        "progress": 0,
+        "status": "pending",
+        "createdAt": "2025-09-25T00:00:00Z",
+        "recurring": true,
+        "category": "History"
+    },
+    {
+        "id": 3,
+        "title": "Science Project",
+        "subject": "Science",
+        "description": "Prepare presentation",
+        "dueDate": "2025-10-10",
+        "priority": "low",
+        "progress": 0,
+        "status": "pending",
+        "createdAt": "2025-09-25T00:00:00Z",
+        "recurring": false,
+        "category": "Science"
+    }
+]

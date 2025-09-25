@@ -1,0 +1,11 @@
+{
+  "name": "smart-study-planner",
+  "version": "1.0.0",
+  "description": "A simple study planner using vanilla JS with enhanced UI/UX",
+  "main": "public/index.html",
+  "scripts": {
+    "start": "echo 'Serve locally with a static server'"
+  },
+  "author": "",
+  "license": "ISC"
+}

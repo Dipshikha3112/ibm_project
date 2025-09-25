@@ -1,0 +1,45 @@
+```gitignore
+# Dependencies
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+
+# Build output
+dist/
+build/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Local configuration
+config/local.json
+
+# API keys and sensitive data
+*.key
+*.pem
+
+# Local server files
+/public/server/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Optional: Ignore custom images if you don't want to track them
+/public/assets/images/

@@ -1,0 +1,9 @@
+<div class="task-item {{priority}} {{status}} {{overdue}}">
+    <h3>{{title}} ({{subject}})</h3>
+    <p>{{description}}</p>
+    <p>Due: {{dueDate}} | Time: {{startTime}} - {{endTime}} | Priority: {{priority}} | Recurring: {{recurring}}</p>
+    <p>Status: {{status}} | Category: {{category}}</p>
+    <input type="range" class="progress-slider" min="0" max="100" value="{{progress}}">
+    <button class="complete-btn"><i class="fas fa-check"></i> Complete</button>
+    <button class="delete-btn"><i class="fas fa-trash"></i> Delete</button>
+</div>

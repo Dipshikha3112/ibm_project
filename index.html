@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Planner</title>
+    <link rel="icon" href="https://img.icons8.com/color/48/000000/book--v1.png" type="image/png">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="src/css/styles.css">
+    <link rel="stylesheet" href="src/css/timeline.css">
+</head>
+<body>
+    <div id="app" class="dashboard">
+        <div class="sidebar-left">
+            <img src="C:\Users\DIPSHIKHA\Pictures\ibm_project\assets\images\Decorative left.jpg" alt="Decorative Left" class="decorative-image">
+        </div>
+        <div class="main-container">
+            <header>
+                <h1>Smart Study Planner</h1>
+                <button id="theme-toggle"><i class="fas fa-moon"></i></button>
+                <button id="settings-toggle"><i class="fas fa-cog"></i></button>
+            </header>
+            <section id="quotes-section" class="carousel-section">
+                <h2><i class="fas fa-quote-left"></i> Motivational Quotes</h2>
+                <div id="quote-display" class="carousel-content"></div>
+            </section>
+            <section id="tips-section" class="carousel-section">
+                <h2><i class="fas fa-lightbulb"></i> Daily Tips</h2>
+                <div id="tip-display" class="carousel-content"></div>
+            </section>
+            <main class="main-content">
+                <section id="task-section" class="item tasks">
+                    <img src="C:\Users\DIPSHIKHA\Pictures\ibm_project\assets\images\task.jpg" alt="Task Image" class="animated-image">
+                    <h2><i class="fas fa-tasks"></i> Tasks</h2>
+                    <input type="text" id="task-search" placeholder="Search tasks...">
+                    <div id="task-form"></div>
+                    <div id="task-list"></div>
+                    <button id="export-tasks"><i class="fas fa-download"></i> Export Tasks</button>
+                    <button id="import-tasks"><i class="fas fa-upload"></i> Import Tasks</button>
+                </section>
+                <section id="timeline-section" class="item timeline">
+                    <img src="C:\Users\DIPSHIKHA\Pictures\ibm_project\assets\images\timeline.jpg" alt="Timeline Image" class="animated-image">
+                    <h2><i class="fas fa-calendar-alt"></i> Timeline</h2>
+                    <select id="timeline-view-mode">
+                        <option value="all">All</option>
+                        <option value="today">Today</option>
+                        <option value="week">This Week</option>
+                        <option value="month">This Month</option>
+                    </select>
+                    <div id="timeline-view"></div>
+                </section>
+                <section id="analytics-section" class="item analytics">
+                    <img src="C:\Users\DIPSHIKHA\Pictures\ibm_project\assets\images\analytics.jpg" alt="Analytics Image" class="animated-image">
+                    <h2><i class="fas fa-chart-bar"></i> Analytics</h2>
+                    <div id="analytics-panel"></div>
+                </section>
+                <section id="pomodoro-section" class="item pomodoro">
+                    <img src="C:\Users\DIPSHIKHA\Pictures\ibm_project\assets\images\pomodoro.jpeg" alt="Pomodoro Image" class="animated-image">
+                    <h2><i class="fas fa-clock"></i> Pomodoro Timer</h2>
+                    <div id="pomodoro-timer">25:00</div>
+                    <button id="pomodoro-start">Start</button>
+                    <button id="pomodoro-stop">Stop</button>
+                    <button id="pomodoro-reset">Reset</button>
+                    <div id="pomodoro-status">Work Session</div>
+                </section>
+                <section id="notes-section" class="item notes">
+                    <img src="C:\Users\DIPSHIKHA\Pictures\ibm_project\assets\images\notes.jpg" alt="Notes Image" class="animated-image">
+                    <h2><i class="fas fa-sticky-note"></i> Notes</h2>
+                    <textarea id="notes-text" placeholder="Write your notes here..."></textarea>
+                    <button id="save-notes">Save Notes</button>
+                </section>
+                <section id="goals-section" class="item goals">
+                    <img src="C:\Users\DIPSHIKHA\Pictures\ibm_project\assets\images\goals.jpg" alt="Goals Image" class="animated-image">
+                    <h2><i class="fas fa-bullseye"></i> Daily Goals</h2>
+                    <div id="goals-list"></div>
+                    <input type="text" id="goal-input" placeholder="Add a goal...">
+                    <button id="add-goal">Add Goal</button>
+                </section>
+                <section id="weather-section" class="item weather">
+                    <img src="C:\Users\DIPSHIKHA\Pictures\ibm_project\assets\images\weather.jpg" alt="Weather Image" class="animated-image">
+                    <h2><i class="fas fa-cloud-sun"></i> Weather</h2>
+                    <div id="weather-display"></div>
+                </section>
+                <section id="streaks-section" class="item streaks">
+                    <img src="C:\Users\DIPSHIKHA\Pictures\ibm_project\assets\images\streaks.jpg" alt="Owl Reminder" class="animated-image">
+                    <h2><i class="fas fa-fire"></i> Study Streaks</h2>
+                    <div id="streak-display">Current Streak: 0 days</div>
+                    <p id="streak-reminder">Hoot hoot! Don't break your streak today!</p>
+                </section>
+                <section id="resources-section" class="item resources">
+                    <img src="C:\Users\DIPSHIKHA\Pictures\ibm_project\assets\images\resources.jpg" alt="Resources Image" class="animated-image">
+                    <h2><i class="fas fa-book"></i> Learning Resources</h2>
+                    <div id="resources-list"></div>
+                    <input type="text" id="resource-input" placeholder="Add resource URL...">
+                    <button id="add-resource">Add Resource</button>
+                </section>
+                <section id="settings-section" class="item settings" style="display: none;">
+                    <img src="C:\Users\DIPSHIKHA\Pictures\ibm_project\assets\images\settings.webp" alt="Settings Image" class="animated-image">
+                    <h2><i class="fas fa-cog"></i> Settings</h2>
+                    <div id="settings-form"></div>
+                </section>
+            </main>
+        </div>
+        <div class="sidebar-right">
+            <img src="C:\Users\DIPSHIKHA\Pictures\ibm_project\assets\images\decorative right .png" alt="Decorative Right" class="decorative-image">
+        </div>
+    </div>
+
+    <!-- Load scripts -->
+    <script src="src/js/storage.js"></script>
+    <script src="src/js/tasks.js"></script>
+    <script src="src/js/timeline.js"></script>
+    <script src="src/js/reminders.js"></script>
+    <script src="src/js/analytics.js"></script>
+    <script src="src/js/pomodoro.js"></script>
+    <script src="src/js/quotes.js"></script>
+    <script src="src/js/daily-tip.js"></script>
+    <script src="src/js/settings.js"></script>
+    <script src="src/js/notes.js"></script>
+    <script src="src/js/goals.js"></script>
+    <script src="src/js/weather.js"></script>
+    <script src="src/js/resources.js"></script>
+    <script src="src/components/TaskForm.js"></script>
+    <script src="src/components/TaskList.js"></script>
+    <script src="src/components/TimelineView.js"></script>
+    <script src="src/components/AnalyticsPanel.js"></script>
+    <script src="src/js/ui.js"></script>
+    <script src="src/js/app.js"></script>
+</body>
+</html>
